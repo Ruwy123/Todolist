@@ -13,9 +13,8 @@ const TodoPage = () => {
         <MenuItems />
       </div>
       <div className="bg-[#FDF1E0] ">
-        <h1 className="text-center text-[#8F4E20] text-3xl mt-7">
-          Ruweidas Todo List
-        </h1>
+        <h1 className="text-center text-[#8F4E20] text-3xl mt-7">todo list</h1>
+
         <div>
           {open ? (
             <FaTimes
@@ -30,7 +29,7 @@ const TodoPage = () => {
           )}
           {open && <MenuItems />}
         </div>
-
+        <TaskInputButton />
         <h2 className="text-center text-[#8F4E20] text-3xl mt-7">Your Tasks</h2>
         <div className="bg-[#E8BE97] max-w-6xl lg:mx-auto overflow-y-auto  rounded-[20]  px-9 py-9 sm:mr-6 ml-6">
           <TaskItems />
